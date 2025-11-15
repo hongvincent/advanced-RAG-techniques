@@ -1,0 +1,107 @@
+[
+  {
+    "id": "FAQ-001",
+    "category": "Shipping",
+    "question": "How long does shipping take?",
+    "answer": "Standard shipping takes 5-7 business days and is free for orders over $50. Expedited shipping (2-3 days) costs $9.99, and Express shipping (1-2 days) costs $19.99. Same-day delivery is available in select cities for $29.99. Processing time is 1 business day for in-stock items.",
+    "keywords": ["shipping", "delivery", "how long", "time", "days", "fast"]
+  },
+  {
+    "id": "FAQ-002",
+    "category": "Returns",
+    "question": "What is your return policy?",
+    "answer": "We offer a 30-day return window from the date of purchase. Products must be in original condition with all accessories and original packaging. Opened items have a 15% restocking fee, while unopened items have no restocking fee. Manufacturing defects within 90 days are eligible for full refund with no restocking fee. VIP customers (5+ years) get an extended 45-day return window.",
+    "keywords": ["return", "refund", "policy", "30 days", "restocking fee"]
+  },
+  {
+    "id": "FAQ-003",
+    "category": "Warranty",
+    "question": "What does the warranty cover?",
+    "answer": "Standard warranty coverage: Laptops & computers have 1 year manufacturer warranty, smartphones & tablets have 1 year, accessories have 90 days, and monitors have 3 years. Warranty covers manufacturing defects, hardware failures under normal use, and screen defects (more than 3 dead pixels). It does NOT cover physical damage, liquid damage, cosmetic damage, software issues, or unauthorized repairs. Extended warranty with accidental damage protection is available for purchase.",
+    "keywords": ["warranty", "coverage", "defect", "protection", "broken"]
+  },
+  {
+    "id": "FAQ-004",
+    "category": "Orders",
+    "question": "How can I track my order?",
+    "answer": "Once your order ships, you'll receive a tracking number via email. You can track your package on our website by entering the tracking number, or directly on the carrier's website (UPS, FedEx, USPS). Tracking information updates every 12-24 hours. If your order shows as 'Processing', it hasn't shipped yet and tracking isn't available.",
+    "keywords": ["tracking", "order", "package", "where is", "status", "shipped"]
+  },
+  {
+    "id": "FAQ-005",
+    "category": "Payment",
+    "question": "What payment methods do you accept?",
+    "answer": "We accept all major credit cards (Visa, Mastercard, American Express, Discover), debit cards, PayPal, Apple Pay, Google Pay, and Amazon Pay. We also offer financing through Affirm and Klarna for purchases over $500. Gift cards and store credit can be applied at checkout. We do not accept cash, checks, or wire transfers.",
+    "keywords": ["payment", "credit card", "paypal", "pay", "financing", "methods"]
+  },
+  {
+    "id": "FAQ-006",
+    "category": "Account",
+    "question": "How do I create an account?",
+    "answer": "Click 'Sign Up' in the top right corner of our website. Enter your email address, create a password, and provide basic information (name, phone, shipping address). You can also sign up using your Google, Apple, or Facebook account. Creating an account allows you to track orders, save addresses, view order history, and receive exclusive offers. Guest checkout is also available if you prefer not to create an account.",
+    "keywords": ["account", "sign up", "register", "create", "login"]
+  },
+  {
+    "id": "FAQ-007",
+    "category": "Pricing",
+    "question": "Do you price match?",
+    "answer": "Yes! We match prices from authorized online retailers and local competitor stores. Requirements: exact same model and condition (new, not refurbished), currently in stock at competitor, and proof of competitor price required. Price matching is available before purchase or within 14 days after purchase. Exclusions: clearance/closeout sales, bundle offers, membership-only prices (e.g., Costco), and auction sites. Contact customer support with competitor information for approval.",
+    "keywords": ["price match", "cheaper", "discount", "lower price", "competitor"]
+  },
+  {
+    "id": "FAQ-008",
+    "category": "Products",
+    "question": "Are refurbished products available?",
+    "answer": "Yes, we offer certified refurbished products at discounted prices. All refurbished items are tested, cleaned, and certified to work like new. They come with a 90-day warranty and can be returned within 30 days. Refurbished products are clearly marked on product pages and typically cost 20-40% less than new. Availability varies by product category.",
+    "keywords": ["refurbished", "used", "certified", "discount", "cheaper"]
+  },
+  {
+    "id": "FAQ-009",
+    "category": "Technical",
+    "question": "My product isn't working. What should I do?",
+    "answer": "First, try these troubleshooting steps: 1) Ensure the product is properly connected/charged, 2) Restart the device, 3) Check for software/firmware updates, 4) Consult the user manual or online guides. If the problem persists, contact our support team with your order number and description of the issue. If within warranty, we'll arrange repair or replacement. If out of warranty, we can provide paid repair options or recommend authorized service centers.",
+    "keywords": ["not working", "broken", "troubleshoot", "problem", "help", "fix"]
+  },
+  {
+    "id": "FAQ-010",
+    "category": "Compatibility",
+    "question": "How do I know if products are compatible?",
+    "answer": "Check product descriptions for compatibility information. For specific questions, use our compatibility checker tool on product pages or contact support. Common compatibility concerns: 1) Chargers - check connector type and wattage, 2) Monitors - verify your computer's video outputs match monitor inputs, 3) Accessories - confirm device compatibility (Mac vs PC, USB-A vs USB-C). Our support team can help verify compatibility before you purchase.",
+    "keywords": ["compatible", "work with", "fit", "connect", "works"]
+  },
+  {
+    "id": "FAQ-011",
+    "category": "International",
+    "question": "Do you ship internationally?",
+    "answer": "We currently ship to the United States (all 50 states), Canada, and Mexico. International shipping costs vary by destination and package weight. Delivery time is 7-14 business days. Customers are responsible for customs fees, duties, and taxes. International orders cannot be returned to US locations; returns must be shipped to our international returns center. Products come with international warranty where applicable.",
+    "keywords": ["international", "canada", "mexico", "overseas", "foreign"]
+  },
+  {
+    "id": "FAQ-012",
+    "category": "Discounts",
+    "question": "How can I get discounts or coupons?",
+    "answer": "Ways to save: 1) Sign up for our newsletter to receive 10% off your first order, 2) Check our Deals section for current promotions, 3) Follow us on social media for exclusive offers, 4) VIP members get early access to sales, 5) Student and military discounts available with verification, 6) Seasonal sales (Black Friday, Back to School, etc.). Coupons cannot be combined unless specifically stated. One coupon per order.",
+    "keywords": ["discount", "coupon", "promo code", "sale", "save money", "deals"]
+  },
+  {
+    "id": "FAQ-013",
+    "category": "Gift Cards",
+    "question": "Can I purchase and use gift cards?",
+    "answer": "Yes! Gift cards are available in denominations of $25, $50, $100, $200, and $500. Digital gift cards are delivered via email within 1 hour. Physical gift cards can be shipped (3-5 days) or picked up in-store. Gift cards never expire and have no fees. They can be used for any purchase on our website or in stores. Balance can be checked online. Gift cards cannot be redeemed for cash except where required by law.",
+    "keywords": ["gift card", "gift certificate", "balance", "redeem", "present"]
+  },
+  {
+    "id": "FAQ-014",
+    "category": "Security",
+    "question": "Is my payment information secure?",
+    "answer": "Yes, absolutely. We use industry-standard SSL encryption (256-bit) to protect all transactions. We are PCI DSS Level 1 certified. Credit card information is never stored on our servers; it's processed through secure payment gateways (Stripe, PayPal). We use fraud detection systems to protect against unauthorized transactions. Your personal information is never sold to third parties. See our Privacy Policy for details.",
+    "keywords": ["secure", "safe", "encryption", "privacy", "credit card security"]
+  },
+  {
+    "id": "FAQ-015",
+    "category": "B2B",
+    "question": "Do you offer business or bulk pricing?",
+    "answer": "Yes! We offer special pricing for businesses, schools, and bulk orders. Benefits include: volume discounts (5-30% depending on quantity), dedicated account manager, net 30 payment terms (with credit approval), custom quotes, priority support, and flexible delivery options. Minimum order of $1,000 or 10 units required. Contact our Business Sales team at business@techstore.com or call 1-800-TECH-BIZ for a custom quote.",
+    "keywords": ["business", "bulk", "wholesale", "volume", "corporate", "quantity"]
+  }
+]
